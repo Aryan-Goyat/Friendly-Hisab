@@ -17,8 +17,6 @@ All ledger details, history, and settings are saved on-device using `localStorag
 - **📅 Date Traveler Engine**: A built-in simulator tool allowing you to fast-forward the reference date (+30d, +90d) to instantly verify interest growth.
 - **📱 Clean Modern UI**: Beautiful responsive layout styled with Tailwind CSS v4, custom pastel gradients, and slate-emerald accents.
 
----
-
 ## 🛠️ Technology Stack
 
 - **Framework**: React 19
