@@ -1,6 +1,6 @@
 # 💵 Friendly Hisab — Peer Lending & Cloud-Synced Interest Tracker
 
-🔗 **Live Demo:** [friendly-hisab.vercel.app](https://friendly-hisab-9pv7gj1nu-aryangoyat1152-1176s-projects.vercel.app/)
+🔗 **Live Demo:** [friendly-hisab.vercel.app](https://friendly-hisab.vercel.app/)
 
 **Friendly Hisab** is a sleek, minimalistic, and mobile-friendly single-page application built to help you track money lent to friends with accrued monthly simple interest. 
 
